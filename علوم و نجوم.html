@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+<meta charset="UTF-8">
+<title>سایت جامع فضا</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Tahoma, sans-serif;
+        background: linear-gradient(to bottom, #0b0f2b, #2a1a4f);
+        color: #fff;
+    }
+    header {
+        background: #1a1f4a;
+        padding: 25px;
+        font-size: 32px;
+        text-align: center;
+        letter-spacing: 2px;
+    }
+    nav {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px;
+        background: #2a1a4f;
+        padding: 12px;
+    }
+    nav button {
+        background: #ff6f61;
+        border: none;
+        padding: 12px 25px;
+        border-radius: 12px;
+        cursor: pointer;
+        color: #fff;
+        font-weight: bold;
+        font-size: 16px;
+        transition: 0.3s;
+    }
+    nav button:hover {
+        background: #ff8a7a;
+        color: #000;
+    }
+    section {
+        padding: 30px;
+        margin: 20px;
+        background: rgba(255,255,255,0.05);
+        border-radius: 15px;
+        text-align: justify;
+    }
+    h2 {
+        color: #ff6f61;
+        font-size: 28px;
+        text-align: center;
+    }
+    p {
+        line-height: 1.7;
+        font-size: 18px;
+    }
+    .home-images {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        justify-content: center;
+        margin-top: 20px;
+    }
+    .home-images img {
+        width: 200px;
+        height: 150px;
+        border-radius: 12px;
+        border: 2px solid #ff6f61;
+    }
+    footer {
+        background: #1a1f4a;
+        text-align: center;
+        padding: 15px;
+        font-size: 16px;
+    }
+</style>
+</head>
+<body>
+
+<header>🌌 سایت جامع فضا 🚀</header>
+
+<nav>
+    <button onclick="showSection('home')">خانه</button>
+    <button onclick="showSection('sun')">خورشید</button>
+    <button onclick="showSection('planets')">سیارات</button>
+    <button onclick="showSection('stars')">ستاره‌ها</button>
+    <button onclick="showSection('blackhole')">سیاه‌چاله</button>
+    <button onclick="showSection('galaxy')">کهکشان‌ها</button>
+    <button onclick="showSection('nasa')">NASA</button>
+    <button onclick="showSection('resources')">منابع</button>
+    <button onclick="showSection('about')">درباره من</button>
+</nav>
+
+<!-- صفحه خانه شلوغ -->
+<section id="home">
+    <h2>🏠 خانه</h2>
+    <p>
+        خوش آمدید به دنیای شگفت‌انگیز فضا! 🌌 این سایت به شما امکان می‌دهد درباره ستاره‌ها،
+        سیارات، سیاه‌چاله‌ها، کهکشان‌ها و حتی ناسا اطلاعات جذاب و علمی بدست بیاورید.
+        می‌توانید با دکمه‌های بالا به هر بخش بروید و توضیحات بیشتری ببینید.
+    </p>
+    <p>
+        فضانوردان هر روز چیزهای جدیدی کشف می‌کنند و دانشمندان با استفاده از تلسکوپ‌ها، ماهواره‌ها
+        و ایستگاه‌های فضایی به ما کمک می‌کنند جهان اطرافمان را بهتر درک کنیم.
+    </p>
+    <p>
+        این بخش شامل تصاویر زیبا از فضا و سیارات است تا حس واقعی جهان را تجربه کنید.
+    </p>
+    <div class="home-images">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Solar_sys8.jpg" alt="سیارات منظومه شمسی">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/2/24/Orion_Nebula_-_Hubble_2006_mosaic_18000.jpg" alt="سحابی اوریون">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/e/e1/Black_Hole_M87_crop_maxres.jpg" alt="سیاه‌چاله M87">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/a/a1/Andromeda_Galaxy_%28with_h-alpha%29.jpg" alt="کهکشان آندرومدا">
+    </div>
+</section>
+
+<section id="sun" style="display:none;">
+    <h2>☀️ خورشید</h2>
+    <p>
+        خورشید ستاره‌ای عظیم و مرکز منظومه شمسی است که نور و گرما را به زمین می‌رساند.
+        انرژی خورشید با همجوشی هسته‌ای تولید می‌شود و میلیاردها سال است که این فرآیند ادامه دارد.
+        بدون خورشید هیچ شکوفایی و حیات روی زمین ممکن نبود.
+        سطح خورشید حدود ۵۵۰۰ درجه سانتی‌گراد و هسته آن حدود ۱۵ میلیون درجه است.
+    </p>
+</section>
+
+<section id="planets" style="display:none;">
+    <h2>🪐 سیارات</h2>
+    <p>
+        منظومه شمسی شامل ۸ سیاره است، از کوچکترین یعنی عطارد تا بزرگترین، مشتری.
+        هر سیاره ویژگی‌های منحصر به فرد دارد؛ برخی گازی، برخی سنگی هستند.
+        زحل با حلقه‌های زیبا و مریخ که ممکن است روزی انسان‌ها به آن سفر کنند.
+        سیاره‌ها در مدار خود به دور خورشید می‌چرخند و فاصله‌شان دما و شرایط محیطی‌شان را تعیین می‌کند.
+    </p>
+</section>
+
+<section id="stars" style="display:none;">
+    <h2>🌟 ستاره‌ها</h2>
+    <p>
+        ستاره‌ها توپ‌های عظیم گاز هستند که بیشترشان از هیدروژن و هلیوم ساخته شده‌اند.
+        با همجوشی هسته‌ای نور و گرما تولید می‌کنند و زندگی در کهکشان‌ها به آن‌ها وابسته است.
+        ستاره‌ها شکل‌ها و اندازه‌های مختلفی دارند؛ بعضی کوچک و سرد و بعضی غول‌پیکر و داغ.
+        نزدیک‌ترین ستاره بعد از خورشید، پروکسیما قنطورس، ۴.۲ سال نوری از ما فاصله دارد.
+    </p>
+</section>
+
+<section id="blackhole" style="display:none;">
+    <h2>🕳️ سیاه‌چاله</h2>
+    <p>
+        سیاه‌چاله‌ها مناطق فضا با جاذبه بسیار قوی هستند که حتی نور نمی‌تواند از آن‌ها فرار کند.
+        معمولاً از مرگ ستاره‌های عظیم ایجاد می‌شوند و می‌توانند اجرام اطراف خود را جذب کنند.
+        مطالعه آن‌ها به دانشمندان کمک می‌کند تا درباره جاذبه، زمان و فضا بیشتر بفهمند.
+        خوشبختانه هیچ سیاه‌چاله‌ای نزدیک زمین وجود ندارد.
+    </p>
+</section>
+
+<section id="galaxy" style="display:none;">
+    <h2>🌌 کهکشان‌ها</h2>
+    <p>
+        کهکشان‌ها مجموعه‌ای عظیم از ستاره‌ها، گازها و گرد و غبار هستند.
+        کهکشان ما، راه شیری، میلیاردها ستاره دارد و زمین جزئی از آن است.
+        کهکشان‌ها شکل‌های مختلف دارند: مارپیچی، بیضوی و نامنظم.
+        نزدیک‌ترین کهکشان بزرگ به ما، آندرومدا، ۲.۵ میلیون سال نوری فاصله دارد.
+    </p>
+</section>
+
+<section id="nasa" style="display:none;">
+    <h2>🚀 ناسا (NASA)</h2>
+    <p>
+        ناسا، سازمان فضایی آمریکا، مسئول برنامه‌های فضایی و تحقیقات علمی است.
+        ناسا تلسکوپ‌ها، فضاپیماها و ماهواره‌های زیادی را راه‌اندازی کرده تا جهان اطراف ما را بررسی کند.
+        این سازمان پروژه‌های مهمی مانند آپولو، مریخ‌نوردها و تلسکوپ فضایی هابل را هدایت کرده است.
+        هدف ناسا پیشرفت علم، اکتشاف سیارات و درک بهتر فضا و کهکشان‌هاست.
+    </p>
+</section>
+
+<section id="resources" style="display:none;">
+    <h2>📚 منابع</h2>
+    <p>
+        - ویکی‌پدیا: صفحات نجوم و فضا  
+        - NASA.gov: اطلاعات رسمی ناسا  
+        - سایت‌های علمی معتبر مانند Space.com و ESA  
+        - کتاب‌های نجوم و فیزیک برای نوجوانان  
+    </p>
+</section>
+
+<section id="about" style="display:none;">
+    <h2>👤 درباره من</h2>
+    <p>
+        من علی رضا لطیفی، ۱۷ ساله از قزوین هستم.
+        عاشق فضا، نجوم و دنیای علمی هستم و دوست دارم چیزها را عمیقاً بفهمم.
+        همچنین عاشق انیمه، سریال و بازی‌های استراتژی هستم و بیشتر اوقات فراغتم را با آن‌ها پر می‌کنم.
+        این سایت نسخه حرفه‌ای و جامع درباره فضاست و هدفش نمایش علاقه‌مندی‌ها و دنیای علمی من است.
+    </p>
+</section>
+
+<footer>
+    ساخته شده توسط: علی رضا لطیفی 🌌 | تاریخ ساخت: 2026-02-04
+</footer>
+
+<script>
+function showSection(id) {
+    const sections = ['home','sun','planets','stars','blackhole','galaxy','nasa','resources','about'];
+    sections.forEach(s => document.getElementById(s).style.display = 'none');
+    document.getElementById(id).style.display = 'block';
+}
+</script>
+
+</body>
+</html>
